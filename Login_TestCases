@@ -1,0 +1,80 @@
+LOGIN PAGE - TEST CASES
+----------------------------------------------------------------
+TEST CASE 01--To Verify login with valid credentials
+
+PRE-CONDITIONS:
+1. User Should be registered in the system.
+2. Test environment accessible (URL, stable build).
+3.Browser cache cleared or private window used.
+4.Test account ready-eg: username-test.user@example.com, password: Test@1234.
+
+Test Data:
+Username: test.user@example.com
+Password: Test@1234
+
+Steps to Execute:
+1. Open browser and navigate to the application login page. eg: (https://example.com/login).
+2. Enter Username = test.user@example.com in the username field.
+3. Enter Password = Test@1234 in the password field.
+4. Click the Login button.
+5. Observe the behavior and landing page.
+
+VALIDATIONS/EXPECTED RESULTS:
+1. User should be successfully authenticated.
+2. User is redirected to the Dashboard page (URL should change to /dashboard).
+3. Dashboard should display user’s name/email on top-right (e.g., “Hello, Test User”).
+4. No error messages shown.
+
+POST CONDITIONS:
+1. User remains logged in.
+2. Note: Log out after test to reset session.
+----------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------
+TEST CASE 02-- Invalid Password Login
+
+PRE-CONDITIONS:
+1. Valid user account exists.
+2. App and login page are accessible.
+
+TEST DATA:
+1. Username: test.user@example.com
+2. Password: WrongPass123
+
+STEPS TO EXECUTE:
+1. Go to login page.
+2. Enter valid username and invalid password.
+3. Click Login.
+
+EXPECTED RESULTS:
+1. Login should fail.
+2. Error message displayed: “Invalid username or password.”
+3. User remains on login page.
+
+POST-CONDITION:
+1. No session created.
+
+-----------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------
+TC003 — Blank Credentials Login
+
+PRE-CONDITIONS:
+1. Login page loaded properly.
+
+TEST DATA:
+1. Username: (blank)
+2. Password: (blank)
+
+STEPS TO EXECUTE:
+1. Open login page.
+2. Leave both fields empty.
+3. Click Login.
+
+EXPECTED RESULTS:
+1. Validation messages displayed (e.g., “Username required”, “Password required”).
+2. User stays on same page.
+
+POST-CONDITIONS:
+1. No login initiated.
+
+----------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------
